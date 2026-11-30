@@ -226,6 +226,8 @@ code { font-family: var(--mono); font-size: .88em; background: var(--card-hi); b
 .legal-list a:hover { border-color: rgba(143, 125, 255, .6); transform: translateY(-1px); }
 .legal-list strong { display: block; font-size: 17px; margin-bottom: 4px; }
 .legal-list span { color: var(--muted); font-size: 15px; }
+.sitemap-group { font-size: 20px; margin: 32px 0 14px; }
+.sitemap-group:first-of-type { margin-top: 8px; }
 .back { display: inline-block; margin-top: 28px; color: var(--muted); font-size: 15px; text-decoration: none; }
 .back:hover { color: var(--text); }
 

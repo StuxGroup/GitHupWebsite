@@ -3,7 +3,7 @@
     "short_name": "GitHup",
     "description": "Uptime monitoring and a status page, run entirely on GitHub.",
     "start_url": "/",
-    "display": "browser",
+    "display": "standalone",
     "background_color": "#0d1117",
     "theme_color": "#0d1117",
     "icons": [
