@@ -4,6 +4,40 @@ All notable changes to GitHupWebsite (githup.stux.group) are documented here. It
 [Date Versioning](https://datevers.ing): each version is the UTC release date as `YY.MM.DD`, plus
 `-1`, `-2`... for later releases the same day. Releases up to v1.4.4 used Semantic Versioning.
 
+## v26.11.30
+
+### Added
+
+- The icon set phones, tablets and bookmarks look for: a 32 px PNG next to the existing ones, and
+  `scripts/make-icons.py`, which rebuilds the whole set (`favicon.ico` with 16/32/48 px, the 180 px Apple icon
+  on the dark background, the 32 and 192 px PNGs, and a maskable 512 px icon with the mark in the middle 80 %)
+  from `site/assets/icon.png`
+- `scripts/stamp-head.py`: writes the five icon tags into every page, each with `?v=<version>`, so a release
+  busts the icon cache. The commit scripts run it, and a test fails if a page's version is stale
+- A not-live local copy: in dev mode, `scripts/devserve.py` marks every page noindex, nofollow, serves a
+  `robots.txt` that allows crawling but lists no sitemap, and sends `X-Robots-Tag: noindex, nofollow`.
+  `--no-dev-mode` serves the site the way production renders
+- Tests for the sitemap (groups, cards matching `sitemap.xml`, the footer link), the live `robots.txt`, no
+  noindex on live pages, and the not-live local copy
+
+### Changed
+
+- The sitemap page shows its cards in groups: GitHup, About, and Boring Legal Stuff with its six pages.
+  The page and `sitemap.xml` still come from one list in `scripts/build-sitemap.py`
+- Every page's head now carries exactly five icon tags: `favicon.ico` (48x48), `icon-32.png`, `icon-192.png`,
+  `apple-touch-icon.png` (`sizes="180x180"`) and `site.webmanifest`, replacing the SVG and 512 px tags (the
+  manifest still lists the 512 px icons)
+- `site.webmanifest` uses `"display": "standalone"`
+- The maskable icon's mark now fills the 80 % safe zone instead of about 60 %
+
+### Fixed
+
+- Icon links had no cache-buster, so phones, home screens and bookmarks could keep showing an old icon after
+  it changed; there was also no 32 or 192 px icon tag, and the Apple icon tag had no size. (The icon itself was
+  already served: `favicon.ico`, the Apple icon and the manifest were all in place.)
+- The old `/changelog/` redirect page carried `noindex`, the only one on the live site. It already points to
+  `/changelogs/` with a canonical link and a redirect, so the noindex is gone
+
 ## v26.11.15-1
 
 ### Changed

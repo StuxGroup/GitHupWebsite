@@ -31,6 +31,10 @@ elif [[ "$DATE" < "$TODAY" ]]; then
     echo "Warning: VERSION.md is dated $DATE, but today is $TODAY (UTC). Releasing today? Use $TODAY." >&2
 fi
 
+# Every page's icon links carry ?v=<version>, so phones and browsers fetch a changed icon.
+PY="$(command -v python3 || command -v python)"
+"$PY" "$DIR/scripts/stamp-head.py"
+
 git add -A
 if ! git diff --cached --quiet; then
     git commit -m "$(cat <<MSG

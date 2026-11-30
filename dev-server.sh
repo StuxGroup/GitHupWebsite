@@ -8,7 +8,7 @@
 #
 # Copies site/ into .dev/public, generates 90 days of example data for the
 # demo monitors in .githup.yml, builds the GitHup status page into
-# .dev/public/demo and serves it all with python -m http.server, so /demo/
+# .dev/public/demo and serves it all with scripts/devserve.py, so /demo/
 # works locally just like https://githup.stux.group/demo/.
 #
 # GitHup itself is found at $GITHUP_PATH, else ../GitHup (a sibling checkout),
@@ -80,4 +80,8 @@ else
     echo "GitHup website (production rendering) at http://127.0.0.1:$PORT/  -  demo at http://127.0.0.1:$PORT/demo/"
 fi
 if [ "$HOST" = "0.0.0.0" ]; then lan_urls "/"; fi
-"$PY" -m http.server "$PORT" --bind "$HOST" --directory .dev/public
+# Dev mode is a copy that is not live: devserve.py marks every page noindex, swaps in a robots.txt
+# with no sitemap and sends X-Robots-Tag. --no-dev-mode serves it the way production renders.
+LIVE=""
+[ "$DEV_MODE" = "1" ] || LIVE="--live"
+"$PY" scripts/devserve.py $LIVE "$PORT" --bind "$HOST" --directory .dev/public

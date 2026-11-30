@@ -37,9 +37,13 @@ Run them before every release.
 - **Header and footer are repeated in every page.** When you change one, change all of them:
   `index.html`, `404.html`, `docs/index.html`, `changelogs/index.html`, `legal/index.html` and
   the six `legal/*/index.html` pages. Each page's `<head>` also carries the one-line theme boot
-  script, so the chosen theme applies before the page paints, and the same favicon tags
-  (`/favicon.ico`, `/assets/icon.png`, `/apple-touch-icon.png`, `/site.webmanifest`); a new page
-  needs them too.
+  script, so the chosen theme applies before the page paints, and the same five icon tags
+  (`/favicon.ico`, `/assets/icon-32.png`, `/assets/icon-192.png`, `/apple-touch-icon.png`,
+  `/site.webmanifest`, each with `?v=<version>`). Copy them into a new page;
+  `python scripts/stamp-head.py` (which the commit scripts run) keeps their version current.
+- **Icons.** The favicon set is built from `site/assets/icon.png` by `python scripts/make-icons.py` (needs
+  Pillow). When the icon changes, replace `icon.png`, run it and commit the results; never edit the
+  generated files by hand.
 - **Discord previews.** Every page except `404.html` has a Discord link preview (a
   `discord:component-embed` JSON block) in its `<head>`, generated from the page's `<title>`,
   description and URL. After changing a page's title or description, or adding a page, run
@@ -57,7 +61,11 @@ Run them before every release.
 - **Legal pages.** The footer always links to **Boring Legal Stuff** at `/legal/`, which links to
   Privacy Policy, Terms and Ethics, Cookies Policy, Imprint, Disclaimer and Opt-Out Preferences.
   Keep them accurate when the site changes (for example if it ever adds analytics or cookies).
-- **Sitemap.** `site/sitemap.xml`, `site/sitemap/index.html` and `site/robots.txt` are generated: after adding or removing a page, edit the `PAGES` list in `scripts/build-sitemap.py` and run `python scripts/build-sitemap.py`, then commit the result. Every footer also links to **Sitemap** next to Boring Legal Stuff.
+- **Sitemap.** `site/sitemap.xml`, `site/sitemap/index.html` and `site/robots.txt` are generated from one
+  page list. A new page goes into the `GROUPS` list in `scripts/build-sitemap.py` as well as into `site/`;
+  then run `python scripts/build-sitemap.py` and `python scripts/build-discord-embeds.py`, and commit the
+  result. Every footer links to **Sitemap** next to Boring Legal Stuff. Live pages never carry `noindex`;
+  the local dev copy gets it from `scripts/devserve.py`. The tests check both.
 - **Don't edit `data/` by hand.** It belongs to GitHup and the workflow.
 
 ## Branches and going live
