@@ -9,7 +9,7 @@ REM                   connect (prints the addresses to open); default is 127.0.0
 REM
 REM Copies site\ into .dev\public, generates 90 days of example data for the
 REM demo monitors in .githup.yml, builds the GitHup status page into
-REM .dev\public\demo and serves it all with python -m http.server, so /demo/
+REM .dev\public\demo and serves it all with scripts\devserve.py, so /demo/
 REM works locally just like https://githup.stux.group/demo/.
 REM
 REM GitHup itself is found at %GITHUP_PATH%, else ..\GitHup (a sibling checkout),
@@ -72,4 +72,8 @@ if "%HOST%"=="0.0.0.0" (
     )
     echo   ^(usually the 192.168.x.x one; allow Python through the firewall if asked^)
 )
-python -m http.server %PORT% --bind %HOST% --directory .dev/public
+REM Dev mode is a copy that is not live: devserve.py marks every page noindex, swaps in a robots.txt
+REM with no sitemap and sends X-Robots-Tag. --no-dev-mode serves it the way production renders.
+set "LIVE="
+if not "%DEV_MODE%"=="1" set "LIVE=--live"
+python scripts\devserve.py %LIVE% %PORT% --bind %HOST% --directory .dev/public

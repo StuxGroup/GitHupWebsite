@@ -31,6 +31,9 @@ if errorlevel 3 (
     exit /b 1
 )
 
+REM Every page's icon links carry ?v=<version>, so phones and browsers fetch a changed icon.
+python "%DIR%scripts\stamp-head.py" || exit /b 1
+
 git add -A
 git diff --cached --quiet
 if errorlevel 1 (

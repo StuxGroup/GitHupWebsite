@@ -16,8 +16,9 @@
 
 - **`site/`**: the static website (home page, `/docs/`, `/changelogs/` (with a redirect from
   `/changelog/`), `404.html`, the **Boring Legal Stuff** hub at `/legal/` with its six
-  sub-pages, `assets/`, and the favicon set: `favicon.ico`, `apple-touch-icon.png` and
-  `site.webmanifest`). Plain HTML, one stylesheet and a few small scripts, no build step. The
+  sub-pages, the grouped `/sitemap/` page with `sitemap.xml` and `robots.txt`, `assets/`, and the favicon
+  set: `favicon.ico`, `apple-touch-icon.png`, `assets/icon-32.png`, `assets/icon-192.png`, the maskable
+  512 px icon and `site.webmanifest`). Plain HTML, one stylesheet and a few small scripts, no build step. The
   look follows GitHup's social preview: the purple-to-blue
   (`#b06bff` → `#3ba7ff`) gradient on dark `#0d1117`, or on a light theme that follows the
   system until the header toggle picks one. `/docs/` renders GitHup's README (from the `v1`
@@ -32,9 +33,15 @@
 - **`.github/workflows/site.yml`**: runs a GitHup `check` on a `*/5` schedule (GitHub runs it best-effort, often far less often), then (when a status
   changes, hourly, and on every push to `site/`) copies `site/`, `CHANGELOG.md` and `VERSION.md` into `_site`, builds the GitHup
   status page into `_site/demo` with `site-dir`, and deploys `_site` with `actions/deploy-pages`.
-- **`scripts/`**: small generators whose output is committed: `build-sitemap.py` (the sitemap
-  pages and `robots.txt`) and `build-discord-embeds.py` (the Discord link preview in each page's
-  `<head>`, with the Open Graph tags as its fallback).
+- **`scripts/`**: small generators whose output is committed, plus the local server:
+  - `build-sitemap.py`: the one grouped page list, and from it the sitemap page, `sitemap.xml` and `robots.txt`.
+  - `build-discord-embeds.py`: the Discord link preview in each page's `<head>`, with the Open Graph tags as its
+    fallback.
+  - `make-icons.py`: rebuilds the favicon set from `site/assets/icon.png` (needs Pillow; run by hand when the
+    icon changes).
+  - `stamp-head.py`: writes the five icon tags, each with `?v=<VERSION.md>`, into every page. The commit
+    scripts run it, so a release always busts the icon cache on phones and browsers.
+  - `devserve.py`: what `dev-server` serves with (see Local development).
 - **`tests/`**: plain-Python tests, no dependencies: `./tests/run.sh`.
 
 Incidents on the demo are real: when a demo monitor goes down, GitHup opens an Issue on this
@@ -56,6 +63,12 @@ monitors, builds the demo into `.dev/public/demo` and serves everything at
 The server listens on `127.0.0.1` only. `--lan` listens on `0.0.0.0` instead and prints a URL for each of the
 machine's IPv4 addresses (usually the `192.168.x.x` one) to open on another device; allow Python through the
 firewall if asked. Opened that way, the home page's demo preview still reads the local `/demo/summary.json`.
+
+GitHub Pages only ever serves the live copy, from `main`: its `robots.txt` lists the sitemap and no page
+carries `noindex`. The local copy in dev mode is not live, so `scripts/devserve.py` marks every page with
+`<meta name="robots" content="noindex, nofollow">`, swaps in a `robots.txt` that allows crawling but lists no
+sitemap, and sends `X-Robots-Tag: noindex, nofollow` on every response. `--no-dev-mode` serves it exactly the way
+production renders.
 
 ## Versioning
 
