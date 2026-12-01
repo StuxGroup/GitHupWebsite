@@ -1,3 +1,4 @@
 {"monitor":"githup-website","month":"2026-12","fields":["t","status","code","ms"],"checks":[
-[1796121386,"up",200,307]
+[1796121386,"up",200,307],
+[1796124329,"up",200,300]
 ]}

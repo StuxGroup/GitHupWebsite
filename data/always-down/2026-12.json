@@ -1,3 +1,4 @@
 {"monitor":"always-down","month":"2026-12","fields":["t","status","code","ms"],"checks":[
-[1796121387,"down",302,77]
+[1796121387,"down",302,77],
+[1796124330,"down",302,98]
 ]}
