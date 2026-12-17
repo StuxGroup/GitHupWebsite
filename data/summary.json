@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797468619,
+ "updated": 1797487555,
  "name": "GitHup Demo",
  "status": "partial",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://githup.stux.group/",
    "status": "up",
    "code": 200,
-   "ms": 543,
-   "checked_at": 1797468617,
+   "ms": 478,
+   "checked_at": 1797487553,
    "last_change": {
     "at": 1790721291,
     "from": "down",
@@ -26,17 +26,17 @@
     "all": 99.832
    },
    "avg_ms": {
-    "24h": 258,
-    "7d": 293,
-    "30d": 278,
+    "24h": 289,
+    "7d": 300,
+    "30d": 280,
     "90d": 360,
     "all": 360
    },
    "totals": {
-    "checks": 597,
-    "available": 596,
-    "ms_sum": 214685,
-    "ms_n": 596,
+    "checks": 598,
+    "available": 597,
+    "ms_sum": 215163,
+    "ms_n": 597,
     "first": 1790720271
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://stux.group/",
    "status": "up",
    "code": 200,
-   "ms": 837,
-   "checked_at": 1797468617,
+   "ms": 618,
+   "checked_at": 1797487553,
    "last_change": {
     "at": 1793548590,
     "from": "down",
@@ -58,21 +58,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 99.497,
-    "all": 99.497
+    "90d": 99.498,
+    "all": 99.498
    },
    "avg_ms": {
-    "24h": 697,
-    "7d": 729,
-    "30d": 872,
-    "90d": 1258,
-    "all": 1258
+    "24h": 686,
+    "7d": 724,
+    "30d": 875,
+    "90d": 1256,
+    "all": 1256
    },
    "totals": {
-    "checks": 597,
-    "available": 594,
-    "ms_sum": 746955,
-    "ms_n": 594,
+    "checks": 598,
+    "available": 595,
+    "ms_sum": 747573,
+    "ms_n": 595,
     "first": 1790720271
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://services.stux.group/",
    "status": "up",
    "code": 200,
-   "ms": 212,
-   "checked_at": 1797468617,
+   "ms": 239,
+   "checked_at": 1797487553,
    "last_change": {
     "at": 1790720271,
     "from": null,
@@ -98,17 +98,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 232,
-    "7d": 305,
-    "30d": 260,
+    "24h": 233,
+    "7d": 302,
+    "30d": 261,
     "90d": 364,
     "all": 364
    },
    "totals": {
-    "checks": 597,
-    "available": 597,
-    "ms_sum": 217397,
-    "ms_n": 597,
+    "checks": 598,
+    "available": 598,
+    "ms_sum": 217636,
+    "ms_n": 598,
     "first": 1790720271
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://global.media.stux.group/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 327,
-   "checked_at": 1797468617,
+   "ms": 335,
+   "checked_at": 1797487553,
    "last_change": {
     "at": 1790720271,
     "from": null,
@@ -134,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 476,
-    "7d": 501,
-    "30d": 479,
-    "90d": 652,
-    "all": 652
+    "24h": 455,
+    "7d": 495,
+    "30d": 477,
+    "90d": 651,
+    "all": 651
    },
    "totals": {
-    "checks": 597,
-    "available": 597,
-    "ms_sum": 389189,
-    "ms_n": 597,
+    "checks": 598,
+    "available": 598,
+    "ms_sum": 389524,
+    "ms_n": 598,
     "first": 1790720271
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://stux.dev/",
    "status": "up",
    "code": 200,
-   "ms": 267,
-   "checked_at": 1797468617,
+   "ms": 298,
+   "checked_at": 1797487553,
    "last_change": {
     "at": 1790908382,
     "from": "down",
@@ -166,21 +166,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 99.831,
-    "all": 99.831
+    "90d": 99.832,
+    "all": 99.832
    },
    "avg_ms": {
-    "24h": 391,
-    "7d": 377,
-    "30d": 546,
+    "24h": 377,
+    "7d": 374,
+    "30d": 548,
     "90d": 568,
     "all": 568
    },
    "totals": {
-    "checks": 595,
-    "available": 594,
-    "ms_sum": 337448,
-    "ms_n": 594,
+    "checks": 596,
+    "available": 595,
+    "ms_sum": 337746,
+    "ms_n": 595,
     "first": 1790721291
    },
    "incident": null
@@ -191,10 +191,118 @@
    "url": "https://stuxedo.com/",
    "status": "up",
    "code": 200,
-   "ms": 609,
-   "checked_at": 1797468617,
+   "ms": 565,
+   "checked_at": 1797487553,
    "last_change": {
     "at": 1793407032,
+    "from": "down",
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 99.665,
+    "all": 99.665
+   },
+   "avg_ms": {
+    "24h": 697,
+    "7d": 522,
+    "30d": 517,
+    "90d": 570,
+    "all": 570
+   },
+   "totals": {
+    "checks": 598,
+    "available": 596,
+    "ms_sum": 339640,
+    "ms_n": 596,
+    "first": 1790720271
+   },
+   "incident": null
+  },
+  {
+   "slug": "stux-music",
+   "name": "Stux.Music",
+   "url": "https://stux.music/",
+   "status": "up",
+   "code": 200,
+   "ms": 556,
+   "checked_at": 1797487553,
+   "last_change": {
+    "at": 1793747401,
+    "from": "down",
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 99.161,
+    "all": 99.161
+   },
+   "avg_ms": {
+    "24h": 684,
+    "7d": 703,
+    "30d": 916,
+    "90d": 1404,
+    "all": 1404
+   },
+   "totals": {
+    "checks": 596,
+    "available": 591,
+    "ms_sum": 830018,
+    "ms_n": 591,
+    "first": 1790721291
+   },
+   "incident": null
+  },
+  {
+   "slug": "ream-st",
+   "name": "Ream.st",
+   "url": "https://ream.st/",
+   "status": "up",
+   "code": 200,
+   "ms": 724,
+   "checked_at": 1797487553,
+   "last_change": {
+    "at": 1793541574,
+    "from": "down",
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 97.818,
+    "all": 97.818
+   },
+   "avg_ms": {
+    "24h": 787,
+    "7d": 779,
+    "30d": 1065,
+    "90d": 1324,
+    "all": 1324
+   },
+   "totals": {
+    "checks": 596,
+    "available": 583,
+    "ms_sum": 771605,
+    "ms_n": 583,
+    "first": 1790721291
+   },
+   "incident": null
+  },
+  {
+   "slug": "multi-st-twitch",
+   "name": "Multi.st Twitch",
+   "url": "https://twitch.multi.st/",
+   "status": "up",
+   "code": 200,
+   "ms": 833,
+   "checked_at": 1797487553,
+   "last_change": {
+    "at": 1793917498,
     "from": "down",
     "to": "up"
    },
@@ -206,125 +314,17 @@
     "all": 99.664
    },
    "avg_ms": {
-    "24h": 719,
-    "7d": 520,
-    "30d": 515,
-    "90d": 570,
-    "all": 570
+    "24h": 997,
+    "7d": 999,
+    "30d": 1069,
+    "90d": 1415,
+    "all": 1415
    },
    "totals": {
-    "checks": 597,
-    "available": 595,
-    "ms_sum": 339075,
-    "ms_n": 595,
-    "first": 1790720271
-   },
-   "incident": null
-  },
-  {
-   "slug": "stux-music",
-   "name": "Stux.Music",
-   "url": "https://stux.music/",
-   "status": "up",
-   "code": 200,
-   "ms": 824,
-   "checked_at": 1797468617,
-   "last_change": {
-    "at": 1793747401,
-    "from": "down",
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 99.159,
-    "all": 99.159
-   },
-   "avg_ms": {
-    "24h": 705,
-    "7d": 709,
-    "30d": 913,
-    "90d": 1406,
-    "all": 1406
-   },
-   "totals": {
-    "checks": 595,
-    "available": 590,
-    "ms_sum": 829462,
-    "ms_n": 590,
-    "first": 1790721291
-   },
-   "incident": null
-  },
-  {
-   "slug": "ream-st",
-   "name": "Ream.st",
-   "url": "https://ream.st/",
-   "status": "up",
-   "code": 200,
-   "ms": 1066,
-   "checked_at": 1797468617,
-   "last_change": {
-    "at": 1793541574,
-    "from": "down",
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 97.815,
-    "all": 97.815
-   },
-   "avg_ms": {
-    "24h": 798,
-    "7d": 781,
-    "30d": 1061,
-    "90d": 1325,
-    "all": 1325
-   },
-   "totals": {
-    "checks": 595,
-    "available": 582,
-    "ms_sum": 770881,
-    "ms_n": 582,
-    "first": 1790721291
-   },
-   "incident": null
-  },
-  {
-   "slug": "multi-st-twitch",
-   "name": "Multi.st Twitch",
-   "url": "https://twitch.multi.st/",
-   "status": "up",
-   "code": 200,
-   "ms": 906,
-   "checked_at": 1797468618,
-   "last_change": {
-    "at": 1793917498,
-    "from": "down",
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 99.663,
-    "all": 99.663
-   },
-   "avg_ms": {
-    "24h": 1024,
-    "7d": 1006,
-    "30d": 1068,
-    "90d": 1416,
-    "all": 1416
-   },
-   "totals": {
-    "checks": 595,
-    "available": 593,
-    "ms_sum": 839793,
-    "ms_n": 593,
+    "checks": 596,
+    "available": 594,
+    "ms_sum": 840626,
+    "ms_n": 594,
     "first": 1790721291
    },
    "incident": null
@@ -335,8 +335,8 @@
    "url": "https://youtube.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 1380,
-   "checked_at": 1797468618,
+   "ms": 1206,
+   "checked_at": 1797487553,
    "last_change": {
     "at": 1790908382,
     "from": "down",
@@ -346,21 +346,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 99.831,
-    "all": 99.831
+    "90d": 99.832,
+    "all": 99.832
    },
    "avg_ms": {
-    "24h": 1088,
-    "7d": 952,
-    "30d": 1173,
+    "24h": 1104,
+    "7d": 962,
+    "30d": 1179,
     "90d": 1315,
     "all": 1315
    },
    "totals": {
-    "checks": 595,
-    "available": 594,
-    "ms_sum": 781281,
-    "ms_n": 594,
+    "checks": 596,
+    "available": 595,
+    "ms_sum": 782487,
+    "ms_n": 595,
     "first": 1790721292
    },
    "incident": null
@@ -371,8 +371,8 @@
    "url": "https://thispagedoesnotexist.stuxgroup.net/",
    "status": "down",
    "code": 302,
-   "ms": 80,
-   "checked_at": 1797468618,
+   "ms": 107,
+   "checked_at": 1797487554,
    "last_change": {
     "at": 1790721292,
     "from": null,
@@ -393,7 +393,7 @@
     "all": null
    },
    "totals": {
-    "checks": 595,
+    "checks": 596,
     "available": 0,
     "ms_sum": 0,
     "ms_n": 0,
@@ -408,7 +408,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 6,
-  "every": 12500
+  "checks": 7,
+  "every": 13573
  }
 }
