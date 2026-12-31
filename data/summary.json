@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798754478,
+ "updated": 1798756499,
  "name": "GitHup Demo",
  "status": "partial",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://githup.stux.group/",
    "status": "up",
    "code": 200,
-   "ms": 215,
-   "checked_at": 1798754473,
+   "ms": 192,
+   "checked_at": 1798756494,
    "last_change": {
     "at": 1790721291,
     "from": "down",
@@ -23,20 +23,20 @@
     "7d": 100.0,
     "30d": 100.0,
     "90d": 100.0,
-    "all": 99.86
+    "all": 99.861
    },
    "avg_ms": {
-    "24h": 255,
-    "7d": 307,
-    "30d": 297,
+    "24h": 247,
+    "7d": 304,
+    "30d": 296,
     "90d": 346,
     "all": 349
    },
    "totals": {
-    "checks": 719,
-    "available": 718,
-    "ms_sum": 250799,
-    "ms_n": 718,
+    "checks": 720,
+    "available": 719,
+    "ms_sum": 250991,
+    "ms_n": 719,
     "first": 1790720271
    },
    "incident": null
@@ -45,21 +45,21 @@
    "slug": "stux-group",
    "name": "Stux.Group",
    "url": "https://stux.group/",
-   "status": "up",
-   "code": 200,
-   "ms": 920,
-   "checked_at": 1798734199,
+   "status": "down",
+   "code": 401,
+   "ms": 149,
+   "checked_at": 1798756494,
    "last_change": {
-    "at": 1793548590,
-    "from": "down",
-    "to": "up"
+    "at": 1798756494,
+    "from": "up",
+    "to": "down"
    },
    "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 99.704,
-    "all": 99.575
+    "24h": 85.714,
+    "7d": 98.0,
+    "30d": 99.408,
+    "90d": 99.557,
+    "all": 99.434
    },
    "avg_ms": {
     "24h": 796,
@@ -69,13 +69,17 @@
     "all": 1180
    },
    "totals": {
-    "checks": 706,
+    "checks": 707,
     "available": 703,
     "ms_sum": 829313,
     "ms_n": 703,
     "first": 1790720271
    },
-   "incident": null
+   "incident": {
+    "number": 30,
+    "url": "https://github.com/StuxGroup/GitHupWebsite/issues/30",
+    "opened": 1798756494
+   }
   },
   {
    "slug": "stux-group-services",
@@ -83,8 +87,8 @@
    "url": "https://services.stux.group/",
    "status": "up",
    "code": 200,
-   "ms": 260,
-   "checked_at": 1798754473,
+   "ms": 188,
+   "checked_at": 1798756494,
    "last_change": {
     "at": 1790720271,
     "from": null,
@@ -98,17 +102,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 330,
-    "7d": 327,
+    "24h": 312,
+    "7d": 324,
     "30d": 299,
     "90d": 352,
-    "all": 355
+    "all": 354
    },
    "totals": {
-    "checks": 719,
-    "available": 719,
-    "ms_sum": 255001,
-    "ms_n": 719,
+    "checks": 720,
+    "available": 720,
+    "ms_sum": 255189,
+    "ms_n": 720,
     "first": 1790720271
    },
    "incident": null
@@ -119,8 +123,8 @@
    "url": "https://global.media.stux.group/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 495,
-   "checked_at": 1798754473,
+   "ms": 330,
+   "checked_at": 1798756494,
    "last_change": {
     "at": 1790720271,
     "from": null,
@@ -134,17 +138,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 379,
-    "7d": 473,
-    "30d": 479,
+    "24h": 373,
+    "7d": 470,
+    "30d": 478,
     "90d": 615,
-    "all": 619
+    "all": 618
    },
    "totals": {
-    "checks": 719,
-    "available": 719,
-    "ms_sum": 444808,
-    "ms_n": 719,
+    "checks": 720,
+    "available": 720,
+    "ms_sum": 445138,
+    "ms_n": 720,
     "first": 1790720271
    },
    "incident": null
@@ -153,21 +157,21 @@
    "slug": "stux-dev",
    "name": "Stux.Dev",
    "url": "https://stux.dev/",
-   "status": "up",
-   "code": 200,
-   "ms": 275,
-   "checked_at": 1798734199,
+   "status": "down",
+   "code": 401,
+   "ms": 146,
+   "checked_at": 1798756494,
    "last_change": {
-    "at": 1790908382,
-    "from": "down",
-    "to": "up"
+    "at": 1798756494,
+    "from": "up",
+    "to": "down"
    },
    "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 99.857
+    "24h": 85.714,
+    "7d": 98.0,
+    "30d": 99.408,
+    "90d": 99.852,
+    "all": 99.716
    },
    "avg_ms": {
     "24h": 320,
@@ -177,33 +181,37 @@
     "all": 538
    },
    "totals": {
-    "checks": 704,
+    "checks": 705,
     "available": 703,
     "ms_sum": 377881,
     "ms_n": 703,
     "first": 1790721291
    },
-   "incident": null
+   "incident": {
+    "number": 31,
+    "url": "https://github.com/StuxGroup/GitHupWebsite/issues/31",
+    "opened": 1798756494
+   }
   },
   {
    "slug": "stuxedo",
    "name": "Stuxedo",
    "url": "https://stuxedo.com/",
-   "status": "up",
-   "code": 200,
-   "ms": 506,
-   "checked_at": 1798734199,
+   "status": "down",
+   "code": 401,
+   "ms": 103,
+   "checked_at": 1798756494,
    "last_change": {
-    "at": 1793407032,
-    "from": "down",
-    "to": "up"
+    "at": 1798756494,
+    "from": "up",
+    "to": "down"
    },
    "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 99.852,
-    "all": 99.716
+    "24h": 85.714,
+    "7d": 98.0,
+    "30d": 99.408,
+    "90d": 99.705,
+    "all": 99.575
    },
    "avg_ms": {
     "24h": 455,
@@ -213,33 +221,37 @@
     "all": 555
    },
    "totals": {
-    "checks": 706,
+    "checks": 707,
     "available": 704,
     "ms_sum": 390712,
     "ms_n": 704,
     "first": 1790720271
    },
-   "incident": null
+   "incident": {
+    "number": 32,
+    "url": "https://github.com/StuxGroup/GitHupWebsite/issues/32",
+    "opened": 1798756494
+   }
   },
   {
    "slug": "stux-music",
    "name": "Stux.Music",
    "url": "https://stux.music/",
-   "status": "up",
-   "code": 200,
-   "ms": 312,
-   "checked_at": 1798734199,
+   "status": "down",
+   "code": 401,
+   "ms": 140,
+   "checked_at": 1798756494,
    "last_change": {
-    "at": 1793747401,
-    "from": "down",
-    "to": "up"
+    "at": 1798756494,
+    "from": "up",
+    "to": "down"
    },
    "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 99.409,
-    "all": 99.289
+    "24h": 85.714,
+    "7d": 98.0,
+    "30d": 99.408,
+    "90d": 99.262,
+    "all": 99.148
    },
    "avg_ms": {
     "24h": 1274,
@@ -249,33 +261,37 @@
     "all": 1329
    },
    "totals": {
-    "checks": 704,
+    "checks": 705,
     "available": 699,
     "ms_sum": 928633,
     "ms_n": 699,
     "first": 1790721291
    },
-   "incident": null
+   "incident": {
+    "number": 33,
+    "url": "https://github.com/StuxGroup/GitHupWebsite/issues/33",
+    "opened": 1798756494
+   }
   },
   {
    "slug": "ream-st",
    "name": "Ream.st",
    "url": "https://ream.st/",
-   "status": "up",
-   "code": 200,
-   "ms": 758,
-   "checked_at": 1798734199,
+   "status": "down",
+   "code": 401,
+   "ms": 125,
+   "checked_at": 1798756494,
    "last_change": {
-    "at": 1793541574,
-    "from": "down",
-    "to": "up"
+    "at": 1798756494,
+    "from": "up",
+    "to": "down"
    },
    "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 99.409,
-    "all": 98.153
+    "24h": 85.714,
+    "7d": 98.0,
+    "30d": 99.408,
+    "90d": 99.262,
+    "all": 98.014
    },
    "avg_ms": {
     "24h": 664,
@@ -285,33 +301,37 @@
     "all": 1253
    },
    "totals": {
-    "checks": 704,
+    "checks": 705,
     "available": 691,
     "ms_sum": 866128,
     "ms_n": 691,
     "first": 1790721291
    },
-   "incident": null
+   "incident": {
+    "number": 34,
+    "url": "https://github.com/StuxGroup/GitHupWebsite/issues/34",
+    "opened": 1798756494
+   }
   },
   {
    "slug": "multi-st-twitch",
    "name": "Multi.st Twitch",
    "url": "https://twitch.multi.st/",
-   "status": "up",
-   "code": 200,
-   "ms": 1578,
-   "checked_at": 1798734199,
+   "status": "down",
+   "code": 401,
+   "ms": 145,
+   "checked_at": 1798756494,
    "last_change": {
-    "at": 1793917498,
-    "from": "down",
-    "to": "up"
+    "at": 1798756494,
+    "from": "up",
+    "to": "down"
    },
    "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 99.852,
-    "all": 99.715
+    "24h": 85.714,
+    "7d": 98.0,
+    "30d": 99.408,
+    "90d": 99.705,
+    "all": 99.574
    },
    "avg_ms": {
     "24h": 1539,
@@ -321,33 +341,37 @@
     "all": 1353
    },
    "totals": {
-    "checks": 704,
+    "checks": 705,
     "available": 702,
     "ms_sum": 949899,
     "ms_n": 702,
     "first": 1790721291
    },
-   "incident": null
+   "incident": {
+    "number": 35,
+    "url": "https://github.com/StuxGroup/GitHupWebsite/issues/35",
+    "opened": 1798756494
+   }
   },
   {
    "slug": "multi-st-youtube",
    "name": "Multi.st YouTube",
    "url": "https://youtube.multi.st/",
-   "status": "up",
-   "code": 200,
-   "ms": 989,
-   "checked_at": 1798734199,
+   "status": "down",
+   "code": 401,
+   "ms": 131,
+   "checked_at": 1798756494,
    "last_change": {
-    "at": 1790908382,
-    "from": "down",
-    "to": "up"
+    "at": 1798756494,
+    "from": "up",
+    "to": "down"
    },
    "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 99.857
+    "24h": 85.714,
+    "7d": 98.0,
+    "30d": 99.408,
+    "90d": 99.852,
+    "all": 99.716
    },
    "avg_ms": {
     "24h": 1091,
@@ -357,13 +381,17 @@
     "all": 1265
    },
    "totals": {
-    "checks": 704,
+    "checks": 705,
     "available": 703,
     "ms_sum": 889027,
     "ms_n": 703,
     "first": 1790721292
    },
-   "incident": null
+   "incident": {
+    "number": 36,
+    "url": "https://github.com/StuxGroup/GitHupWebsite/issues/36",
+    "opened": 1798756494
+   }
   },
   {
    "slug": "always-down",
@@ -371,8 +399,8 @@
    "url": "https://thispagedoesnotexist.stuxgroup.net/",
    "status": "down",
    "code": 302,
-   "ms": 56,
-   "checked_at": 1798754474,
+   "ms": 37,
+   "checked_at": 1798756495,
    "last_change": {
     "at": 1790721292,
     "from": null,
@@ -393,7 +421,7 @@
     "all": null
    },
    "totals": {
-    "checks": 717,
+    "checks": 718,
     "available": 0,
     "ms_sum": 0,
     "ms_n": 0,
@@ -408,7 +436,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 7,
-  "every": 12632
+  "checks": 8,
+  "every": 11116
  }
 }
